@@ -4,7 +4,7 @@ const Navbar = () => {
       <img src="/aut.png" width={60} height={50} />
       <div className="grid justify-between">
       <h1 className="font-medium">Controle de Estoque</h1>
-      <h2>Automação</h2>
+      <h2 className="flex justify-center">Automação</h2>
    
       </div>
        

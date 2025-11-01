@@ -12,7 +12,6 @@ import Swal from "sweetalert2";
 
 
 
-
 const ContactCard = ({ contact }) => {
   const { isOpen, onClose, onOpen } = useDisclouse();
 
